@@ -1,0 +1,83 @@
+{
+  "MUMZ-1001": {
+    "customer": "Layla A.",
+    "country": "AE",
+    "items": ["Pampers Premium Care Size 3 (x2 packs)"],
+    "status": "delivered",
+    "ordered_on": "2026-04-18",
+    "delivered_on": "2026-04-20",
+    "total_aed": 89,
+    "payment": "card"
+  },
+  "MUMZ-1042": {
+    "customer": "Sara H.",
+    "country": "SA",
+    "items": ["Maxi-Cosi Pebble 360 car seat"],
+    "status": "in_transit",
+    "ordered_on": "2026-04-25",
+    "delivered_on": null,
+    "total_aed": 1899,
+    "payment": "cod"
+  },
+  "MUMZ-1077": {
+    "customer": "Noura K.",
+    "country": "AE",
+    "items": ["Joie Litetrax 4 stroller", "Joie rain cover"],
+    "status": "delivered",
+    "ordered_on": "2026-04-10",
+    "delivered_on": "2026-04-12",
+    "total_aed": 1249,
+    "payment": "card"
+  },
+  "MUMZ-1133": {
+    "customer": "Hala M.",
+    "country": "KW",
+    "items": ["Mothercare baby grow set 0-3M (x3)"],
+    "status": "delivered",
+    "ordered_on": "2026-04-05",
+    "delivered_on": "2026-04-09",
+    "total_aed": 165,
+    "payment": "card"
+  },
+  "MUMZ-1188": {
+    "customer": "Reem T.",
+    "country": "AE",
+    "items": ["Aptamil Stage 1 formula (x4 tins)"],
+    "status": "delivered",
+    "ordered_on": "2026-04-15",
+    "delivered_on": "2026-04-17",
+    "total_aed": 312,
+    "payment": "card"
+  },
+  "MUMZ-2001": {
+    "customer": "Mariam B.",
+    "country": "AE",
+    "items": ["Cybex Eezy S Twist 2 stroller"],
+    "status": "delivered",
+    "ordered_on": "2026-04-01",
+    "delivered_on": "2026-04-03",
+    "total_aed": 2199,
+    "payment": "card"
+  },
+  "MUMZ-2099": {
+    "customer": "Fatima D.",
+    "country": "QA",
+    "items": ["Philips Avent SCD843 monitor"],
+    "status": "out_for_delivery",
+    "ordered_on": "2026-04-23",
+    "delivered_on": null,
+    "total_aed": 549,
+    "payment": "card"
+  },
+  "MUMZ-2150": {
+    "customer": "Aisha R.",
+    "country": "AE",
+    "items": ["Carter's bodysuits 6-9M (x5)"],
+    "status": "delayed",
+    "ordered_on": "2026-04-12",
+    "promised_by": "2026-04-17",
+    "delivered_on": null,
+    "total_aed": 199,
+    "payment": "cod"
+  }
+}

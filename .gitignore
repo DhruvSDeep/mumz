@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+.claude/
+*.faiss
+.DS_Store
+eval_full_run.log
+# eval_results.json is intentionally NOT ignored — it's the canonical run artefact
+# we cite from EVALS.md, useful for reviewers who don't want to run the full eval.
