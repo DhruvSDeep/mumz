@@ -4,6 +4,8 @@
 
 The whole stack runs on a laptop with no paid API key.
 
+**3-min walkthrough:** https://www.loom.com/share/5c738ee7b470464f85da067fd188da68
+
 ## AI usage note (5 lines)
 
 - **Pipeline LLM**: `qwen2.5:7b` via local Ollama — does the triage classification and the EN/AR/mixed reply generation.
